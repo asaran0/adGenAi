@@ -21,6 +21,7 @@ sdist/
 var/
 wheels/
 share/python-wheels/
+output/
 *.egg-info/
 .installed.cfg
 *.egg
@@ -138,6 +139,9 @@ celerybeat.pid
 .env
 .envrc
 .venv
+ai-env/
+xtts-env/
+yt-env/
 env/
 venv/
 ENV/
